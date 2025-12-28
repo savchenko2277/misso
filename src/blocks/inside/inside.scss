@@ -1,0 +1,35 @@
+@use 'lib' as *;
+
+.inside {
+	$self: &;
+
+	padding: fluid(96px, 48px) 0;
+	text-align: center;
+
+	&__container {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+	}
+
+	&__title {
+		max-width: 720px;
+		margin-bottom: fluid(48px, 32px);
+	}
+
+	&__gallery {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		gap: fluid(24px, 8px);
+	}
+
+	&__gallery-item {
+		aspect-ratio: 16 / 9;
+		width: 100%;
+		border-radius: fluid(8px, 4px);
+		overflow: hidden;
+		object-fit: cover;
+		cursor: pointer;
+	}
+
+}

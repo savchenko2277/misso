@@ -1,0 +1,49 @@
+@use 'lib' as *;
+
+.coorparatives {
+	$self: &;
+
+	padding: fluid(96px, 48px) 0;
+	color: var(--text-main);
+	text-align: center;
+	background: var(--bg-secondary);
+
+	&__container {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+	}
+
+	&__title {
+		margin-bottom: fluid(48px, 32px);
+	}
+
+	&__about {
+		max-width: 640px;
+		line-height: 150%;
+		font-size: fluid(18px, 16px);
+		margin-bottom: fluid(36px, 32px);
+	}
+
+	&__desc {
+		font-size: fluid(24px, 20px);
+		color: var(--text-title);
+		font-weight: 700;
+		margin-bottom: fluid(36px, 32px);
+	}
+
+	&__item {
+		max-width: 360px;
+	}
+
+	&__item-image {
+		width: 100%;
+		object-fit: contain;
+		margin-bottom: 32px;
+		overflow: hidden;
+		border-radius: 8px;
+	}
+
+	&__item-btn {}
+
+}

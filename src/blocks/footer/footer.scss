@@ -1,0 +1,76 @@
+@use 'lib' as *;
+
+.footer {
+	$self: &;
+
+	position: relative;
+	padding: fluid(128px, 96px) 0;
+
+
+	&__container {
+		display: flex;
+		flex-direction: column;
+		gap: 24px;
+	}
+
+	&__content {
+		padding: fluid(48px, 24px) fluid(32px, 16px);
+		background: var(--bg-secondary);
+		border-radius: 8px;
+		overflow: hidden;
+		color: var(--text-main);
+		max-width: 480px;
+		width: 100%;
+		position: relative;
+		z-index: 1;
+
+		@include media("<=xs") {
+			max-width: 100%;
+			background: transparent;
+			padding: 0;
+		}
+	}
+
+	&__title {
+		margin-bottom: 24px;
+	}
+
+	&__contact-list {
+		display: flex;
+		flex-direction: column;
+		gap: 8px;
+		margin-bottom: 24px;
+	}
+
+	&__contact-item {}
+
+	&__socials {
+		display: flex;
+		flex-direction: row;
+		align-items: center;
+		gap: 8px;
+	}
+
+	&__social {
+		svg {
+			width: 24px;
+			height: 24px;
+			fill: var(--text-title);
+		}
+	}
+
+	&__map {
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		z-index: 0;
+
+		@include media("<=xs") {
+			position: static;
+			aspect-ratio: 16 / 9;
+			width: 100%;
+		}
+	}
+
+}

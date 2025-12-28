@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>SVG &lt;symbol&gt; sprite preview | svg-sprite</title>
+        <style>
+            body {
+                padding: 0;
+                margin: 0;
+                color: #666;
+                background: #fafafa;
+                font-family: Arial, Helvetica, sans-serif;
+                font-size: 1em;
+                line-height: 1.4;
+            }
+
+            header {
+                display: block;
+                padding: 3em 3em 2em;
+                background-color: #fff;
+            }
+
+            header p {
+                margin: 2em 0 0;
+            }
+
+            section {
+                border-top: 1px solid #eee;
+                padding: 2em 3em 0;
+            }
+
+            section ul {
+                margin: 0;
+                padding: 0;
+            }
+
+            section li {
+                display: inline-block;
+                background-color: #fff;
+                position: relative;
+                margin: 0 2em 2em 0;
+                vertical-align: top;
+                border: 1px solid #ccc;
+                padding: 1em 1em 3em;
+                cursor: default;
+            }
+
+            .icon-box {
+                margin: 0;
+                width: 144px;
+                height: 144px;
+                position: relative;
+                background: #ccc url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12'%3E%3Cpath fill='%23fff' d='M6 0h6v6H6zM0 6h6v6H0z'/%3E%3C/svg%3E") top left repeat;
+                border: 1px solid #ccc;
+                display: table-cell;
+                vertical-align: middle;
+                text-align: center;
+            }
+
+            .icon {
+                display: inline-block;
+            }
+
+            h1 {
+                margin-top: 0;
+            }
+
+            h2 {
+                margin: 0;
+                padding: 0;
+                font-size: 1em;
+                font-weight: 400;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                position: absolute;
+                left: 1em;
+                right: 1em;
+                bottom: 1em;
+            }
+
+            footer {
+                display: block;
+                margin: 0;
+                padding: 0 3em 3em;
+            }
+
+            footer p {
+                margin: 0;
+                font-size: .7em;
+            }
+
+            footer a {
+                color: #0f7595;
+                margin-left: 0;
+            }
+        </style>
+
+<!--
+Sprite shape dimensions
+====================================================================================================
+You will need to set the sprite shape dimensions via CSS when you use them as inline SVG, otherwise
+they would become a huge 100% in size. You may use the following dimension classes for doing so.
+They might well be outsourced to an external stylesheet of course.
+-->
+
+<style>
+ .svg-arrow-down-dims { width: 800px; height: 800px; }
+ .svg-call-dims { width: 24px; height: 24px; }
+ .svg-close-dims { width: 800px; height: 800px; }
+ .svg-telegram-dims { width: 800px; height: 800px; }
+ .svg-whatsapp-dims { width: 800px; height: 800px; }
+</style>
+
+<!--
+====================================================================================================
+-->
+
+    </head>
+    <body>
+
+<!--
+Inline <symbol> SVG sprite
+====================================================================================================
+This is an inlined version of the generated SVG sprite. The single images may be <use>d everywhere
+below within this document. Please see
+
+    https://github.com/svg-sprite/svg-sprite/blob/main/docs/configuration.md#defs--symbol-mode
+
+for further details on how to create this embeddable sprite variant.
+-->
+
+<svg width="0" height="0" style="position:absolute">
+     <symbol viewBox="0 0 24 24" id="arrow-down" xmlns="http://www.w3.org/2000/svg"><path d="M5.707 9.71a1 1 0 0 0 0 1.415l4.892 4.887a2 2 0 0 0 2.828 0l4.89-4.89a1 1 0 1 0-1.414-1.415l-4.185 4.186a1 1 0 0 1-1.415 0L7.121 9.71a1 1 0 0 0-1.414 0Z"/></symbol>
+     <symbol stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" id="call" xmlns="http://www.w3.org/2000/svg"><path d="M14.05 6A5 5 0 0 1 18 10m-3.95-8a9 9 0 0 1 8 7.94m0 7v3a2 2 0 0 1-2 2h-.19a19.79 19.79 0 0 1-8.63-3.07 19.52 19.52 0 0 1-6-6 19.82 19.82 0 0 1-3.11-8.69A2 2 0 0 1 3.93 2h3.18a2 2 0 0 1 2 1.72 13 13 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 13 13 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+     <symbol viewBox="0 0 24 24" id="close" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M5.293 5.293a1 1 0 0 1 1.414 0L12 10.586l5.293-5.293a1 1 0 1 1 1.414 1.414L13.414 12l5.293 5.293a1 1 0 0 1-1.414 1.414L12 13.414l-5.293 5.293a1 1 0 0 1-1.414-1.414L10.586 12 5.293 6.707a1 1 0 0 1 0-1.414Z"/></symbol>
+     <symbol viewBox="0 0 32 32" id="telegram" xmlns="http://www.w3.org/2000/svg"><path d="M22.122 10.04h.022c.209 0 .403.065.562.177l-.003-.002a.632.632 0 0 1 .213.403v.003a2.553 2.553 0 0 1 .024.598v-.009c-.225 2.369-1.201 8.114-1.697 10.766-.21 1.123-.623 1.499-1.023 1.535-.869.081-1.529-.574-2.371-1.126-1.318-.865-2.063-1.403-3.342-2.246-1.479-.973-.52-1.51.322-2.384.221-.23 4.052-3.715 4.127-4.031a.308.308 0 0 0-.07-.265.34.34 0 0 0-.185-.053.364.364 0 0 0-.128.024l.002-.001q-.198.045-6.316 4.174a2.805 2.805 0 0 1-1.619.599h-.006a10.542 10.542 0 0 1-2.401-.573l.074.024c-.938-.306-1.683-.467-1.619-.985q.051-.404 1.114-.827 6.548-2.853 8.733-3.761a22.627 22.627 0 0 1 5.429-2.01l.157-.031zM15.93 1.025C7.628 1.045.905 7.78.905 16.085c0 8.317 6.742 15.06 15.06 15.06s15.06-6.742 15.06-15.06c0-8.305-6.723-15.04-15.023-15.06H15.93z"/></symbol>
+     <symbol viewBox="0 0 24 24" id="whatsapp" xmlns="http://www.w3.org/2000/svg"><path d="M22 6.55a12.61 12.61 0 0 0-.1-1.29 4.29 4.29 0 0 0-.37-1.08 3.66 3.66 0 0 0-.71-1 3.91 3.91 0 0 0-1-.71 4.28 4.28 0 0 0-1.08-.36A10.21 10.21 0 0 0 17.46 2H6.55a12.61 12.61 0 0 0-1.29.1 4.29 4.29 0 0 0-1.08.37 3.66 3.66 0 0 0-1 .71 3.91 3.91 0 0 0-.71 1 4.28 4.28 0 0 0-.36 1.08A10.21 10.21 0 0 0 2 6.54V17.45a12.61 12.61 0 0 0 .1 1.29 4.29 4.29 0 0 0 .37 1.08 3.66 3.66 0 0 0 .71 1 3.91 3.91 0 0 0 1 .71 4.28 4.28 0 0 0 1.08.36 10.21 10.21 0 0 0 1.28.11h10.91a12.61 12.61 0 0 0 1.29-.1 4.29 4.29 0 0 0 1.08-.37 3.66 3.66 0 0 0 1-.71 3.91 3.91 0 0 0 .71-1 4.28 4.28 0 0 0 .36-1.08 10.21 10.21 0 0 0 .11-1.28V6.55ZM12.23 19a7.12 7.12 0 0 1-3.43-.9l-3.8 1 1-3.72a7.11 7.11 0 0 1-1-3.58 7.18 7.18 0 1 1 7.23 7.2Zm0-13.13A6 6 0 0 0 7.18 15l.14.23-.6 2.19L9 16.8l.22.13a6 6 0 0 0 3 .83 6 6 0 0 0 6-6 6 6 0 0 0-6-6Zm3.5 8.52a1.82 1.82 0 0 1-1.21.85 2.33 2.33 0 0 1-1.12-.07 8.9 8.9 0 0 1-1-.38 8 8 0 0 1-3.06-2.7 3.48 3.48 0 0 1-.73-1.85 2 2 0 0 1 .63-1.5.65.65 0 0 1 .48-.22H10c.11 0 .26 0 .4.31s.51 1.24.56 1.33a.34.34 0 0 1 0 .31 1.14 1.14 0 0 1-.18.3c-.09.11-.19.24-.27.32s-.18.18-.08.36a5.56 5.56 0 0 0 1 1.24 5 5 0 0 0 1.44.89c.18.09.29.08.39 0s.45-.52.57-.7.24-.15.4-.09 1.05.49 1.23.58.29.13.34.21a1.56 1.56 0 0 1-.07.78Z"/></symbol>
+</svg>
+
+<!--
+====================================================================================================
+-->
+
+        <header>
+            <h1>SVG <code>&lt;symbol&gt;</code> sprite preview</h1>
+            <p>This preview features two methods of using the generated sprite in conjunction with inline SVG. Please have a look at the HTML source for further details and be aware of the following constraints:</p>
+            <ul>
+                <li>Your browser has to <a href="https://caniuse.com/svg-html5" target="_blank" rel="noopener noreferrer">support inline SVG</a> for these techniques to work.</li>
+                <li>The embedded sprite (A) slightly differs from the generated external one. Please <a href="https://github.com/svg-sprite/svg-sprite/blob/main/docs/configuration.md#defs--symbol-mode" target="_blank" rel="noopener noreferrer">see the documentation</a> for details on how to create such an embeddable sprite.</li>
+            </ul>
+        </header>
+        <section>
+
+<!--
+A) Inline SVG with embedded sprite
+====================================================================================================
+These SVG images make use of fragment identifiers (IDs) and are extracted out of the inline sprite
+embedded above. They may be styled via CSS.
+-->
+
+            <h3>A) Inline SVG with embedded sprite</h3>
+            <ul>
+
+             <li title="arrow-down">
+                    <div class="icon-box">
+                        <svg class="svg-arrow-down-dims">
+                            <use xlink:href="#arrow-down"></use>
+                        </svg>
+                    </div>
+                    <h2>arrow-down, </h2>
+                </li>
+             <li title="call">
+                    <div class="icon-box">
+                        <svg class="svg-call-dims">
+                            <use xlink:href="#call"></use>
+                        </svg>
+                    </div>
+                    <h2>call, </h2>
+                </li>
+             <li title="close">
+                    <div class="icon-box">
+                        <svg class="svg-close-dims">
+                            <use xlink:href="#close"></use>
+                        </svg>
+                    </div>
+                    <h2>close, </h2>
+                </li>
+             <li title="telegram">
+                    <div class="icon-box">
+                        <svg class="svg-telegram-dims">
+                            <use xlink:href="#telegram"></use>
+                        </svg>
+                    </div>
+                    <h2>telegram, </h2>
+                </li>
+             <li title="whatsapp">
+                    <div class="icon-box">
+                        <svg class="svg-whatsapp-dims">
+                            <use xlink:href="#whatsapp"></use>
+                        </svg>
+                    </div>
+                    <h2>whatsapp, </h2>
+                </li>
+         </ul>
+
+<!--
+====================================================================================================
+-->
+
+        </section>
+        <section>
+
+<!--
+B) Inline SVG with external sprite
+====================================================================================================
+These SVG images make use of an URL + fragment identifiers (IDs) and refer to the regular external
+SVG sprite. They may be styled via CSS.
+-->
+
+            <h3>B) Inline SVG with external sprite</h3>
+            <ul>
+
+             <li title="arrow-down">
+                    <div class="icon-box">
+                        <svg class="svg-arrow-down-dims">
+                            <use xlink:href="_sprite.svg#arrow-down"></use>
+                        </svg>
+                    </div>
+                    <h2>arrow-down</h2>
+                </li>
+             <li title="call">
+                    <div class="icon-box">
+                        <svg class="svg-call-dims">
+                            <use xlink:href="_sprite.svg#call"></use>
+                        </svg>
+                    </div>
+                    <h2>call</h2>
+                </li>
+             <li title="close">
+                    <div class="icon-box">
+                        <svg class="svg-close-dims">
+                            <use xlink:href="_sprite.svg#close"></use>
+                        </svg>
+                    </div>
+                    <h2>close</h2>
+                </li>
+             <li title="telegram">
+                    <div class="icon-box">
+                        <svg class="svg-telegram-dims">
+                            <use xlink:href="_sprite.svg#telegram"></use>
+                        </svg>
+                    </div>
+                    <h2>telegram</h2>
+                </li>
+             <li title="whatsapp">
+                    <div class="icon-box">
+                        <svg class="svg-whatsapp-dims">
+                            <use xlink:href="_sprite.svg#whatsapp"></use>
+                        </svg>
+                    </div>
+                    <h2>whatsapp</h2>
+                </li>
+         </ul>
+
+<!--
+====================================================================================================
+-->
+
+        </section>
+        <footer>
+            <p>Generated at Sun, 28 Dec 2025 21:40:04 GMT by <a href="https://github.com/svg-sprite/svg-sprite" target="_blank" rel="noopener noreferrer">svg-sprite</a>.</p>
+        </footer>
+    </body>
+</html>

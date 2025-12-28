@@ -1,0 +1,60 @@
+$matches: (
+	xxxxlg: 1920,
+	xxxlg: 1680,
+	xxlg: 1440,
+	xlg: 1280,
+	lg: 1100,
+	md: 960,
+	sm: 780,
+	xs: 640,
+	xxs: 480,
+	xxxs: 360
+);
+
+:root {
+	--size: 16px;
+	--container: 1200px;
+	--gap: 24px;
+
+	--trans: 0.3s ease-in-out;
+
+	/* ===== BACKGROUND ===== */
+	--bg-main: #0E0E11;        /* основной фон */
+	--bg-secondary: #14141A;   /* секции / карточки */
+	--bg-tertiary: #1C1C24;    /* hover / active */
+	--bg-border: #262633;     /* бордеры / разделители */
+
+	/* ===== TEXT ===== */
+	--text-title: #FFFFFF;    /* заголовки */
+	--text-main: #D1D1E0;     /* основной текст */
+	--text-muted: #9A9AB0;    /* вторичный текст */
+	--text-subtle: #6F6F85;   /* подписи, мета */
+
+	/* ===== ACCENT (CLUB) ===== */
+	--accent-primary: #B517FF; /* фиолетовый неон */
+	--accent-secondary: #FF2E88; /* розовый неон */
+	--accent-cold: #2DE2E6;   /* холодный неон */
+	--accent-warm: #FFD166;   /* золото / премиум */
+
+	/* ===== GASTRO ===== */
+	--gastro-wine: #8C1D18;   /* винный */
+	--gastro-caramel: #C46D3B;/* карамель / коньяк */
+	--gastro-cream: #E6B980;  /* сливочный */
+
+	/* ===== STATES ===== */
+	--success: #2ECC71;
+	--warning: #F4B400;
+	--error: #FF4D4F;
+
+	/* ===== SHADOWS ===== */
+	--shadow-soft: 0 10px 30px rgba(0,0,0,.35);
+	--shadow-neon: 0 0 24px rgba(181,23,255,.45);
+
+	/* ===== GRADIENTS ===== */
+	--gradient-club: linear-gradient(135deg, #B517FF 0%, #FF2E88 100%);
+	--gradient-dark: linear-gradient(180deg, #0E0E11 0%, #14141A 100%);
+	
+	@media screen and (max-width: 480px) {
+		--gap: 16px;
+	}
+}

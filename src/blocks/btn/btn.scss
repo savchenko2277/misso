@@ -1,0 +1,20 @@
+@use 'lib' as *;
+
+.btn {
+	$self: &;
+
+	@include flex-center;
+
+	padding: fluid(20px, 16px) fluid(48px, 32px);
+	line-height: 120%;
+	background: var(--accent-warm);
+	transition: all var(--trans);
+	color: var(--bg-main);
+	font-size: fludi(18px, 16px);
+	font-weight: 700;
+	border-radius: 8px;
+
+	&:hover {
+		background: var(--gastro-cream);
+	}
+}

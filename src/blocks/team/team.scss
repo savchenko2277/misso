@@ -1,0 +1,54 @@
+@use 'lib' as *;
+
+.team {
+	$self: &;
+
+	padding: fluid(96px, 48px) 0;
+	background: var(--bg-secondary);
+
+	&__container {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+	}
+
+	&__title {
+		margin-bottom: fluid(48px, 32px);
+	}
+
+	&__cards {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		gap: fluid(48px, 8px);
+
+		@include media("<=md") {
+			grid-template-columns: repeat(2, 1fr);
+		}
+	}
+
+	&__card {
+		border-radius: fluid(8px, 4px);
+		overflow: hidden;
+	}
+
+	&__card-image {
+		aspect-ratio: 9 / 11;
+		object-fit: cover;
+	}
+
+	&__card-content {
+		background: var(--text-title);
+		padding: fluid(20px, 12px) fluid(20px, 8px);
+		display: flex;
+		flex-direction: column;
+		gap: 8px;
+	}
+
+	&__card-name {
+		font-weight: 700;
+		font-size: fluid(20px, 18px);
+	}
+
+	&__card-info {}
+
+}

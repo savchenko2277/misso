@@ -1,0 +1,48 @@
+@use 'lib' as *;
+
+.menu {
+	$self: &;
+
+	padding: fluid(96px, 48px) 0;
+	color: var(--color-main);
+	background: var(--bg-secondary);
+
+	&__container {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		max-width: 960px;
+	}
+
+	&__title {
+		margin-bottom: fluid(36px, 32px);
+	}
+
+	&__photos {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		gap: fluid(32px, 16px);
+		margin-bottom: fluid(36px, 32px);
+
+		@include media("<=xs") {
+			grid-template-columns: 100%;
+		}
+	}
+
+	&__photo {
+		width: 100%;
+		aspect-ratio: 16 / 9;
+		object-fit: cover;
+		border-radius: 8px;
+		overflow: hidden;
+	}
+
+	&__gallery-link.btn {
+
+	}
+
+	&__gallery {
+		display: none;
+	}
+
+}

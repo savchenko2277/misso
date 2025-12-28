@@ -1,0 +1,55 @@
+@use 'lib' as * with(
+	$breakpoints: (
+		'xxxs': 360px,
+		'xxs': 480px,
+		'xs': 640px,
+		'sm': 780px,
+		'md': 960px,
+		'lg': 1100px,
+		'xlg': 1280px,
+		'xxlg': 1440px,
+		'xxxlg': 1680px,
+		'xxxxlg': 1928px
+	)
+);
+
+@use "../blocks/**/*.scss";
+@use "../../node_modules/@fancyapps/ui/dist/fancybox/fancybox.css";
+
+// Подключение шрифтов
+
+@include font-face("Inter_18pt-Regular", "Inter", 400);
+@include font-face("Inter_18pt-Medium",  "Inter", 500);
+@include font-face("Inter_18pt-Bold",    "Inter", 700);
+@include font-face("Inter_18pt-Black",   "Inter", 900);
+
+body, html {
+	background-color: var(--bg-main);
+	font-size: var(--size);
+	color: var(---text-main);
+	font-family: "Inter", sans-serif;
+	line-height: 1.2;
+	font-weight: 400;
+	display: flex;
+	flex-flow: column nowrap;
+	min-height: 100vh;
+}
+
+.container {
+	$self: &;
+
+	width: min(var(--container), calc(100% - var(--gap) * 2));
+	margin: 0 auto;
+}
+
+.footer {
+	flex: 0 0 auto; 
+	margin-top: auto; 
+}
+
+.sprite {
+	display: none;
+}
+
+em { font-style: italic; }
+strong { font-weight: bold; }
