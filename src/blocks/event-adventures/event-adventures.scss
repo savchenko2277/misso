@@ -1,0 +1,40 @@
+@use 'lib' as *;
+
+.event-adventures {
+	$self: &;
+
+	padding: fluid(96px, 48px) 0;
+
+	&__container {
+		display: grid;
+		grid-template-columns: repeat(4, 1fr);
+		gap: 32px;
+
+		@include media("<=lg") {
+			grid-template-columns: repeat(2, 1fr);
+		}
+
+		@include media("<=xs") {
+			grid-template-columns: 100%;
+		}
+	}
+
+	&__item {
+		display: flex;
+		flex-direction: column;
+		gap: 24px;
+	}
+
+	&__item-title {
+		font-size: 28px;
+		color: var(--gastro-cream);
+		font-weight: 700;
+		padding-bottom: 24px;
+		border-bottom: 1px solid var(--gastro-cream);
+	}
+
+	&__desc {
+		color: var(--text-main);
+	}
+
+}

@@ -1,0 +1,51 @@
+@use 'lib' as *;
+
+.event-promo {
+	$self: &;
+
+	position: relative;
+	z-index: 1;
+
+	&__bg {
+		position: absolute;
+		inset: 0;
+		z-index: -1;
+
+		img {
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+		}
+
+		&::after {
+			content: '';
+			position: absolute;
+			inset: 0;
+			width: 100%;
+			height: 100%;
+			background: rgba($color: #000000, $alpha: 0.6)
+		}
+	}
+
+	&__container {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		gap: 48px;
+		z-index: 1;
+		min-height: 100vh;
+		text-align: center;
+	}
+
+	&__title {}
+
+	&__desc {
+		font-size: 18px;
+		color: var(--text-main);
+		max-width: 960px;
+	}
+
+	&__link {}
+
+}

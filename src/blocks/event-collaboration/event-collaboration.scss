@@ -1,0 +1,67 @@
+@use 'lib' as *;
+
+.event-collaboration {
+	$self: &;
+
+	padding: fluid(96px, 48px) 0;
+
+	&__container {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: 32px;
+	}
+
+	&__title {
+
+	}
+
+	&__desc {
+		color: var(--text-main);
+	}
+
+	&__body {
+		max-width: 960px;
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		gap: 48px;
+
+		@include media("<=xs") {
+			grid-template-columns: 100%;
+		}
+	}
+
+	&__gallery {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		gap: 16px;
+
+		img {
+			object-fit: cover;
+			aspect-ratio: 1 / 1;
+		}
+	}
+
+	&__about {
+		display: flex;
+		flex-direction: column;
+		gap: 24px;
+
+		@include media("<=xs") {
+			order: -1;
+		}
+	}
+
+	&__about-title {
+		color: var(--accent-warm);
+	}
+
+	&__about-desc {
+		color: var(--text-main);
+	}
+
+	&__link {
+
+	}
+
+}

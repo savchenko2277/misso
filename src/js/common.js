@@ -56,6 +56,20 @@ const setGallery = () => {
 	Fancybox.bind('[data-fancybox]', {});
 }
 
+const setBlockFaq = () => {
+	const faqBlock = document.querySelector('.faq');
+	if (!faqBlock) return;
+
+	const faqItems = faqBlock.querySelectorAll('.faq__item');
+
+	faqItems.forEach(item => {
+		const head = item.querySelector('.faq__item-title');
+		head.addEventListener('click', () => {
+			item.classList.toggle('active');
+		})
+	})
+}
+
 // Запуск функций
 document.addEventListener('DOMContentLoaded', () => {
 	updateVH();
@@ -63,4 +77,5 @@ document.addEventListener('DOMContentLoaded', () => {
 	setHeader();
 	setGallery();
 	setPromoBlock();
+	setBlockFaq();
 })

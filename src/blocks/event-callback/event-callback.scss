@@ -1,0 +1,53 @@
+@use 'lib' as *;
+
+.event-callback {
+	$self: &;
+
+	padding: fluid(96px, 48px) 0;
+	overflow: hidden;
+
+	&__container {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		gap: 48px;
+		text-align: center;
+	}
+
+	&__title {
+		color: var(--accent-warm);
+		position: relative;
+
+		&::after {
+			content: '';
+			position: absolute;
+			left: calc(100% + 24px);
+			top: 50%;
+			width: 100vw;
+			height: 3px;
+			background: var(--accent-warm)
+		}
+
+		&::before {
+			content: '';
+			position: absolute;
+			right: calc(100% + 24px);
+			top: 50%;
+			width: 100vw;
+			height: 3px;
+			background: var(--accent-warm)
+		}
+	}
+
+	&__desc {
+		color: var(--text-main);
+		font-size: fluid(20px, 16px);
+		max-width: 960px;
+	}
+
+	&__link {
+
+	}
+
+}
